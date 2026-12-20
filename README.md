@@ -45,6 +45,8 @@ Today I combine that business background with **data, BI and automation**, and I
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**Unifique**](https://github.com/Gonrossi/Central-Estadisticas-De-Ventas) · [Live Demo](https://unifica-bice.vercel.app) | Unified sales, ad spend and web traffic analytics SaaS (Mercado Libre, Meta Ads, GA4, Tiendanube, Shopify): multi-tenant PostgreSQL data model, MER vs. ROAS and ARS/USD conversion | PostgreSQL (Supabase) · TypeScript · Next.js · Vercel |
+| [**CSV Dashboard**](https://github.com/Gonrossi/Aplicaci-n-power-BI-Dashboard) | Web app that turns any CSV or Excel file into an interactive dashboard: KPIs, cross-filtering, Pareto 80/20, Waterfall, decomposition tree, forecasting, anomaly detection and data quality audit | Python · Streamlit · Pandas · Plotly |
 | **Debt by Category Dashboard** *(in progress)* | Data model of invoices, suppliers, departments and spending categories, built to track debt and payments | Power BI · Power Query |
 | **Ruta BI** | Interactive app to learn BI: visual lessons, formula cards explained step by step and comprehension questions | Python · JavaScript · HTML |
 | **Subscription Auditor** | Reads bank and card statements, finds recurring charges and price increases. Runs 100% locally | Python · automated tests |
@@ -83,9 +85,10 @@ Today I combine that business background with **data, BI and automation**, and I
 
 ## 🎓 Education
 
-- **Higher Technical Degree in Data Science** · Teclab · *2025 – 2027 (in progress)*
+- **Higher Technical Degree in Data Science** · Teclab · *2025 – 2027 (1st year completed, currently in 2nd year)*
 - **B.A. in Business Administration** · Universidad Nacional de Córdoba · *2025*
-- **Extra training:** Power Query, pivot tables and dashboards in Excel
+- **Public Accounting** · Universidad Nacional de Córdoba · *2018 – 2024 (incomplete — accounting, audit & public finance foundation)*
+- **Extra training:** Data Analytics, Power Query, pivot tables and dashboards in Excel
 
 🌎 **Languages:** Spanish (native) · English (basic)
 
@@ -93,4 +96,4 @@ Today I combine that business background with **data, BI and automation**, and I
 
 ## 📫 Let's connect
 
-💼 [**LinkedIn**](https://www.linkedin.com/in/gonzalo-jes%C3%BAs-rossi/)
+💼 [**LinkedIn**](https://www.linkedin.com/in/gonzalo-jesus-rossi/)
